@@ -1,0 +1,146 @@
+1️⃣ What I Did in This Project
+
+In this project, I worked on a customer churn dataset to predict whether a customer will leave the company or stay.
+
+🔹 Data Understanding & EDA
+
+I loaded the dataset and checked:
+
+shape of the data
+
+data types
+
+missing values
+
+I performed Exploratory Data Analysis (EDA) to understand customer behavior.
+
+From EDA, I observed:
+
+Customers with short tenure are more likely to churn
+
+Contract type and monthly charges strongly affect churn
+
+🔹 Data Preprocessing
+
+I converted categorical variables into numerical values.
+
+The target column Churn was encoded:
+
+Yes → 1
+
+No → 0
+
+Important features were selected.
+
+The dataset was split into:
+
+80% training data
+
+20% testing data
+
+Feature scaling was applied so all models perform fairly.
+
+2️⃣ Models I Used
+
+I tested multiple machine learning models to find the best one:
+
+Logistic Regression
+
+Decision Tree
+
+Random Forest
+
+XGBoost
+
+👉 All models were trained and evaluated first instead of choosing one randomly.
+
+3️⃣ Model Comparison & Selection
+
+After evaluating all models, I compared their accuracy scores.
+
+Logistic Regression achieved the highest accuracy among all models.
+
+Because of its strong performance, Logistic Regression was selected as the final model.
+
+The final training and predictions were done using this model.
+
+This shows the importance of testing multiple models before final selection.
+
+4️⃣ Best Model Performance (Logistic Regression)
+
+Logistic Regression gave around 80% accuracy.
+
+Model evaluation included:
+
+Accuracy
+
+Precision
+
+Recall
+
+F1-Score
+
+A confusion matrix was also used to analyze predictions.
+
+📌 In churn prediction, recall is important, because missing churn customers can lead to business loss.
+
+5️⃣ What My Results Mean
+
+The model can effectively predict customer churn.
+
+Even a simple model like Logistic Regression can perform very well when:
+
+data is cleaned properly
+
+features are selected carefully
+
+Key churn factors:
+
+short tenure
+
+high monthly charges
+
+short-term contracts
+
+6️⃣ What I Learned From This Project (Most Important)
+✅ Technical Learnings
+
+How to perform EDA on real business data
+
+How to preprocess and scale features
+
+How to test multiple ML models
+
+How to select the best model based on accuracy
+
+Why simpler models can sometimes outperform complex ones
+
+✅ Business Learnings
+
+Churn prediction helps companies reduce customer loss
+
+Data-driven decisions are better than assumptions
+
+✅ Overall Learning
+
+This project helped me understand how machine learning solves real business problems.
+
+I learned how to:
+
+analyze data
+
+compare models
+
+select the best model
+
+explain results clearly
+
+7️⃣ Final Conclusion
+
+Multiple models were tested
+
+Logistic Regression gave the best accuracy
+
+Final training was done using Logistic Regression
+
+This project improved both my machine learning and analytical skills
